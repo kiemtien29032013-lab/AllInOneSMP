@@ -1,0 +1,37 @@
+prefix: "&8[&aSMP&8] &r"
+server-name: "&a&lVIETNAM SMP"
+currency-symbol: "$"
+starting-balance: 500.0
+
+# Bao ve khu vuc Spawn (ban kinh block quanh spawn)
+spawn-protection-radius: 32
+spawn-disable-pvp: true
+
+# Gioi han nha va dat claim
+max-homes: 5
+max-claims: 10
+claim-cost: 200.0
+
+# Teleport
+teleport-delay-seconds: 3
+rtp-max-radius: 2500
+rtp-min-radius: 200
+rtp-cooldown-seconds: 60
+
+# Tinh nang SMP tien loi
+starter-kit: true
+tree-capitator: true
+vein-miner: true
+auto-save-minutes: 5
+scoreboard-enabled: true
+chat-format-enabled: true
+death-coords-message: true
+
+# Dinh dang chat
+chat-format-player: "&7[&aMember&7] &f{player}&8: &f{message}"
+chat-format-admin: "&7[&cAdmin&7] &c{player}&8: &e{message}"
+
+# Thong bao vao/ra server
+join-message: "&a+ &f{player} &7da tham gia server!"
+quit-message: "&c- &f{player} &7da roi server!"
+first-join-message: "&e&lCHAO MUNG! &f{player} &7lan dau den voi {server}&7!"

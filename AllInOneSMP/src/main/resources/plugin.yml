@@ -1,0 +1,107 @@
+name: AllInOneSMP
+version: '${project.version}'
+main: vn.allinonesmp.AllInOneSMP
+api-version: '1.21'
+author: Gemini
+description: Plugin All-in-One cho server Minecraft SMP
+
+commands:
+  smp:
+    description: Lenh quan ly AllInOneSMP
+    usage: /smp reload
+    permission: allinonesmp.admin
+  spawn:
+    description: Ve khu vuc Spawn
+  setspawn:
+    description: Dat vi tri Spawn (Admin)
+    permission: allinonesmp.admin
+  sethome:
+    description: Luu vi tri nha
+    usage: /sethome [ten]
+  home:
+    description: Dich chuyen ve nha
+    usage: /home [ten]
+  delhome:
+    description: Xoa nha da luu
+    usage: /delhome [ten]
+  homes:
+    description: Xem danh sach nha
+  tpa:
+    description: Xin dich chuyen den nguoi choi
+    usage: /tpa <nguoi>
+  tpahere:
+    description: Moi nguoi choi dich chuyen den ban
+    usage: /tpahere <nguoi>
+  tpaccept:
+    description: Dong y yeu cau dich chuyen
+  tpdeny:
+    description: Tu choi yeu cau dich chuyen
+  back:
+    description: Quay lai vi tri truoc do hoac noi chet
+  rtp:
+    description: Dich chuyen ngau nhien den noi an toan
+  money:
+    description: Xem so tien hien tai
+    aliases: [bal, balance]
+  pay:
+    description: Chuyen tien cho nguoi choi khac
+    usage: /pay <nguoi> <so tien>
+  baltop:
+    description: Bang xep hang dai gia
+  eco:
+    description: Quan ly tien te (Admin)
+    usage: /eco <give|take|set> <nguoi> <so tien>
+    permission: allinonesmp.admin
+  shop:
+    description: Mo cua hang SMP
+  claim:
+    description: Bao ve chunk hien tai
+  unclaim:
+    description: Go bao ve chunk hien tai
+  claims:
+    description: Xem danh sach dat da claim
+  trust:
+    description: Cap quyen su dung dat claim
+    usage: /trust <nguoi>
+  untrust:
+    description: Go quyen su dung dat claim
+    usage: /untrust <nguoi>
+  gm:
+    description: Doi che do choi (Admin)
+    usage: /gm <0|1|2|3>
+    permission: allinonesmp.admin
+  gmc:
+    description: Creative mode
+    permission: allinonesmp.admin
+  gms:
+    description: Survival mode
+    permission: allinonesmp.admin
+  heal:
+    description: Hoi mau
+    permission: allinonesmp.admin
+  feed:
+    description: Hoi do doi
+    permission: allinonesmp.admin
+  fly:
+    description: Bat/tat bay
+    permission: allinonesmp.admin
+  ec:
+    description: Mo Ender Chest tu xa
+    aliases: [enderchest]
+  wb:
+    description: Mo Ban che tao tu xa
+    aliases: [workbench, craft]
+  trash:
+    description: Mo thung rac
+  invsee:
+    description: Xem tui do nguoi choi (Admin)
+    usage: /invsee <nguoi>
+    permission: allinonesmp.admin
+
+permissions:
+  allinonesmp.admin:
+    description: Quyen quan tri toan bo AllInOneSMP
+    default: op
+  allinonesmp.player:
+    description: Quyen co ban cua nguoi choi SMP
+    default: true
